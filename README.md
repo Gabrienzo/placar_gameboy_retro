@@ -1,0 +1,3 @@
+- Placar criado durante a disciplina DESENVOLVIMENTO DE SISTEMAS PARA DISPOSITIVOS MÓVEIS (DIM0524) ministrada pelo professor JOAO GUILHERME DOMINGOS DE OLIVEIRA.
+- Arquivo "layout_main.xml" fornecido em pelo professor enquanto o arquivo "MainActivity" foi construido de forma iterativa durante a aula.
+- Customizações feitas de forma livre por min.
